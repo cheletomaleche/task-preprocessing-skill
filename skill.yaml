@@ -1,0 +1,5 @@
+name: task_preprocessing
+title: 任務預處理分流（智慧分流版）
+description: 收到任務先分級分流：選最適任的 skill，評估主代理／外部模型／雲端算力／子代理路線，簡單任務靜默、中型給短卡、有取捨給選項。
+category: 任務分流
+include_in_prompt: false
